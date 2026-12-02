@@ -10,10 +10,17 @@
         
     Grâce au principe des tableaux parallèles, afficher chaque jeu avec sa durée passée dessus
 */
+
 class Program
 {
     static void Main(string[] args)
     {
-        
+        string[] gameTitles = { "Gta", "Minecraft", "LifeIsStrange", "R6", "RDR2" };
+        int[] minutesPlayed = { 56301, 29435, 1453, 31893, 32156 };
+
+        for (int i = 0; i < gameTitles.Length; i++)
+        {
+            Console.WriteLine($"{gameTitles[i]} : {minutesPlayed[i]} minutes");
+        }
     }
 }
